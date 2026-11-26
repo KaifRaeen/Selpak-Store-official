@@ -1,0 +1,6 @@
+{
+  "name": "Selpak Official Store",
+  "description": "Shop Selpak 2026 household & hygiene essentials — toilet paper, kitchen towels, facial tissues, pocket hankies, wet wipes, and napkins.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

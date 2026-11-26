@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Selpak Official Store — Everyday Household &amp; Hygiene Essentials</title>
+    <meta
+      name="description"
+      content="Shop Selpak 2026 household & hygiene essentials — toilet paper, kitchen towels, facial tissues, pocket hankies, wet wipes, and napkins with transparent MRP pricing."
+    />
+    <meta property="og:title" content="Selpak Official Store — Everyday Household & Hygiene Essentials" />
+    <meta
+      property="og:description"
+      content="Explore the complete Selpak 2026 product range: 3-Ply & 4-Ply toilet rolls, Calorie Absorb kitchen towels, facial tissue boxes, pocket hankies, wipes, and napkins."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,700;1,9..40,400&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/src/styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#app-root">Skip to main content</a>
+
+    <!-- Slim Promotional Top Strip (<= 38px, dismissible) -->
+    <div id="promo-strip" class="promo-strip" role="region" aria-label="Store promotion">
+      <div class="container promo-strip-inner">
+        <p class="promo-strip-text">
+          Complimentary doorstep delivery on orders above ₹999 · Official 2026 Catalogue MRP Pricing
+        </p>
+        <button id="dismiss-promo" class="promo-strip-close" type="button" aria-label="Dismiss announcement">
+          &times;
+        </button>
+      </div>
+    </div>
+
+    <!-- 3-Zone Top Navigation Header -->
+    <header class="site-header">
+      <div class="container header-inner">
+        <!-- Zone 1: Single-line Brand Wordmark -->
+        <a href="#/" class="brand-wordmark" aria-label="Selpak Official Store Home">
+          <svg class="brand-heart" width="28" height="24" viewBox="0 0 28 24" fill="none" aria-hidden="true">
+            <path
+              d="M14 22.4C14 22.4 2.2 15.1 2.2 7.4C2.2 3.9 4.9 1.4 8.2 1.4C10.5 1.4 12.6 2.6 14 4.6C15.4 2.6 17.5 1.4 19.8 1.4C23.1 1.4 25.8 3.9 25.8 7.4C25.8 15.1 14 22.4 14 22.4Z"
+              fill="#0057B8"
+            />
+            <path
+              d="M8.5 5.6C6.4 5.6 5.1 7 5.1 8.8"
+              stroke="#FFFFFF"
+              stroke-width="1.6"
+              stroke-linecap="round"
+              opacity="0.7"
+            />
+          </svg>
+          <span class="brand-text">Selpak</span>
+        </a>
+
+        <!-- Zone 2: Concise Single-Line Nav Links -->
+        <nav class="primary-nav" aria-label="Primary navigation">
+          <a href="#/shop" data-nav="shop" class="nav-link">Shop</a>
+          <a href="#/categories" data-nav="categories" class="nav-link">Categories</a>
+          <a href="#/shop?filter=bestsellers" data-nav="bestsellers" class="nav-link">Best Sellers</a>
+          <a href="#/about" data-nav="about" class="nav-link">About</a>
+          <a href="#/faq" data-nav="faq" class="nav-link">FAQ</a>
+        </nav>
+
+        <!-- Zone 3: Search, Wishlist & Primary Cart Action -->
+        <div class="header-actions">
+          <button
+            id="open-search-btn"
+            class="icon-btn"
+            type="button"
+            aria-label="Search products"
+            aria-expanded="false"
+            aria-controls="search-panel"
+          >
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+            <span class="action-label-desktop">Search</span>
+          </button>
+
+          <a href="#/wishlist" class="icon-btn" aria-label="Wishlist">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+            </svg>
+            <span id="header-wishlist-count" class="count-sup" aria-live="polite">0</span>
+          </a>
+
+          <button id="open-cart-btn" class="btn btn-primary header-cart-btn" type="button" aria-label="Open shopping cart">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="9" cy="21" r="1"></circle>
+              <circle cx="20" cy="21" r="1"></circle>
+              <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+            </svg>
+            <span class="header-cart-label">Cart</span>
+            <span id="header-cart-count" class="tabular-nums">(<span id="header-cart-num">0</span>)</span>
+          </button>
+
+          <button
+            id="mobile-menu-btn"
+            class="icon-btn mobile-only"
+            type="button"
+            aria-label="Open navigation menu"
+            aria-expanded="false"
+            aria-controls="mobile-drawer"
+          >
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="3" y1="6" x2="21" y2="6"></line>
+              <line x1="3" y1="12" x2="21" y2="12"></line>
+              <line x1="3" y1="18" x2="21" y2="18"></line>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Expandable Instant Search Panel -->
+      <div id="search-panel" class="search-panel" hidden>
+        <div class="container search-panel-inner">
+          <form id="header-search-form" class="search-form" role="search">
+            <label for="header-search-input" class="sr-only">Search Selpak products by name, category, pack size, or barcode</label>
+            <input
+              id="header-search-input"
+              class="search-input"
+              type="search"
+              placeholder="Search toilet rolls, kitchen towels, tissues, hankies, wipes, or barcode..."
+              autocomplete="off"
+            />
+            <button type="submit" class="btn btn-primary">Search</button>
+            <button id="close-search-btn" type="button" class="btn btn-ghost" aria-label="Close search">Close</button>
+          </form>
+          <div id="search-live-results" class="search-live-results" aria-live="polite"></div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Page Container -->
+    <main id="app-root" tabindex="-1"></main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div class="footer-brand-col">
+          <a href="#/" class="brand-wordmark footer-logo">
+            <svg class="brand-heart" width="26" height="22" viewBox="0 0 28 24" fill="none" aria-hidden="true">
+              <path
+                d="M14 22.4C14 22.4 2.2 15.1 2.2 7.4C2.2 3.9 4.9 1.4 8.2 1.4C10.5 1.4 12.6 2.6 14 4.6C15.4 2.6 17.5 1.4 19.8 1.4C23.1 1.4 25.8 3.9 25.8 7.4C25.8 15.1 14 22.4 14 22.4Z"
+                fill="#0057B8"
+              />
+            </svg>
+            <span class="brand-text">Selpak</span>
+          </a>
+          <p class="footer-desc">
+            Trusted household paper and personal care essentials from Eczacıbaşı. Transparent 2026 Catalogue MRP pricing across bath, kitchen, dining, and on-the-go care.
+          </p>
+          <p class="footer-distributor">
+            Authorized Distribution Partner: Hariom Marketing, Mumbai · Tel: +91 81691 61409
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-heading">Categories</h3>
+          <ul class="footer-links">
+            <li><a href="#/shop?category=toilet-paper">Toilet Paper</a></li>
+            <li><a href="#/shop?category=kitchen-towel">Kitchen Towels</a></li>
+            <li><a href="#/shop?category=facial-tissue">Facial Tissue</a></li>
+            <li><a href="#/shop?category=hanky">Pocket Hankies</a></li>
+            <li><a href="#/shop?category=wet-wipes">Wet Tissues &amp; Wipes</a></li>
+            <li><a href="#/shop?category=napkin">Table Napkins</a></li>
+            <li><a href="#/shop?category=professional">Selpak Professional</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-heading">Store &amp; Account</h3>
+          <ul class="footer-links">
+            <li><a href="#/">Home</a></li>
+            <li><a href="#/shop">Full Catalogue</a></li>
+            <li><a href="#/categories">All Categories</a></li>
+            <li><a href="#/wishlist">Saved Wishlist</a></li>
+            <li><a href="#/cart">Shopping Cart</a></li>
+            <li><a href="#/checkout">Simulated Checkout</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-heading">Information</h3>
+          <ul class="footer-links">
+            <li><a href="#/about">About Selpak</a></li>
+            <li><a href="#/contact">Contact &amp; Bulk Orders</a></li>
+            <li><a href="#/faq">Frequently Asked Questions</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="container footer-bottom">
+        <p>&copy; 2026 Selpak Storefront Demo · Official 2026 Catalogue Data. All checkout orders are simulated locally with no payment gateway.</p>
+      </div>
+    </footer>
+
+    <!-- Backdrop for Drawers -->
+    <div id="drawer-backdrop" class="drawer-backdrop" hidden></div>
+
+    <!-- Slide-Over Cart Drawer -->
+    <aside
+      id="cart-drawer"
+      class="drawer drawer-right"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="cart-drawer-title"
+      hidden
+    >
+      <div class="drawer-header">
+        <h2 id="cart-drawer-title" class="drawer-title">Shopping Cart</h2>
+        <button id="close-cart-btn" class="icon-btn" type="button" aria-label="Close shopping cart">
+          &times;
+        </button>
+      </div>
+      <div id="cart-drawer-body" class="drawer-body"></div>
+      <div id="cart-drawer-footer" class="drawer-footer"></div>
+    </aside>
+
+    <!-- Mobile Navigation Drawer -->
+    <aside
+      id="mobile-drawer"
+      class="drawer drawer-left"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="mobile-drawer-title"
+      hidden
+    >
+      <div class="drawer-header">
+        <h2 id="mobile-drawer-title" class="drawer-title">Browse Selpak</h2>
+        <button id="close-mobile-btn" class="icon-btn" type="button" aria-label="Close menu">
+          &times;
+        </button>
+      </div>
+      <nav class="mobile-nav-list" aria-label="Mobile navigation">
+        <a href="#/" class="mobile-nav-link">Home</a>
+        <a href="#/shop" class="mobile-nav-link">Shop All Products</a>
+        <a href="#/categories" class="mobile-nav-link">Categories</a>
+        <a href="#/shop?filter=bestsellers" class="mobile-nav-link">Best Sellers</a>
+        <a href="#/wishlist" class="mobile-nav-link">Wishlist</a>
+        <a href="#/cart" class="mobile-nav-link">Shopping Cart</a>
+        <a href="#/checkout" class="mobile-nav-link">Checkout</a>
+        <a href="#/about" class="mobile-nav-link">About Selpak</a>
+        <a href="#/contact" class="mobile-nav-link">Contact</a>
+        <a href="#/faq" class="mobile-nav-link">FAQ</a>
+      </nav>
+    </aside>
+
+    <!-- Live Toast Notifications -->
+    <div id="toast-region" class="toast-region" aria-live="polite" aria-atomic="true"></div>
+
+    <script type="module" src="/src/js/app.js"></script>
+  </body>
+</html>
